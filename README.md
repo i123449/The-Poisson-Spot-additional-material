@@ -53,7 +53,3 @@ The simulations rely on the scalar, paraxial Fresnel approximation. Results are 
 - N ≥ 500, L ≫ σ, L ≫ √(λz) (numerical limits of the 2D script, where L is `size`).
 
 See Sec. VII of the article for examples of what happens when these conditions are broken.
-
-## Contact
-
-Juan C. Vallejo – juancarlos.vallejo@urjc.es
